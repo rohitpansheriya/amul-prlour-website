@@ -16,7 +16,7 @@ const MENU_CATEGORIES = [
     title: "Amul Ice Cream Scoops & Sundaes",
     description:
       "Rich, creamy scoops in waffle cones, cups, and loaded sundaes with chocolate fudge and roasted nuts.",
-    image: "images/scoops-sundaes.jpg",
+    image: "images/scoops-sundaes.png",
     imageAlt: "Amul Ice Cream Scoops and Sundaes in waffle cones and bowls",
     whatsappText: "Hi Amul Parlour, I would like to order Amul Ice Cream Scoops & Sundaes.",
     items: [
@@ -33,7 +33,7 @@ const MENU_CATEGORIES = [
     title: "Family Packs & Tubs",
     description:
       "Take home 750ml, 1L, and 2L party tubs in classic Vanilla, Chocolate, Butterscotch, and Kesar Pista.",
-    image: "images/family-packs.jpg",
+    image: "images/family-packs.png",
     imageAlt: "Amul Ice Cream Family Packs and Tubs",
     whatsappText: "Hi Amul Parlour, I would like to order Amul Family Packs & Tubs.",
     items: [
