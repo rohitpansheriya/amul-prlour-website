@@ -1164,3 +1164,151 @@ h1, h2, h3, h4 {
     padding-bottom: 92px;
   }
 }
+
+/* ==========================================================================
+   Image Shimmer Loading & Smooth Text/Scroll Animations
+   ========================================================================== */
+@keyframes shimmerSweep {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Shimmer skeleton on image containers while loading */
+.hero-image-frame,
+.menu-card-media {
+  background: linear-gradient(
+    110deg,
+    #e8f2ff 20%,
+    #f5f9ff 35%,
+    #dbeafe 50%,
+    #e8f2ff 65%
+  );
+  background-size: 220% 100%;
+  animation: shimmerSweep 1.5s linear infinite;
+}
+
+.hero-image-frame.loaded,
+.menu-card-media.loaded {
+  animation: none;
+  background: var(--amul-blue-soft);
+}
+
+.hero-image-frame img,
+.menu-card-media img {
+  opacity: 0;
+  transform: scale(1.03);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-image-frame img.is-loaded,
+.menu-card-media img.is-loaded {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.menu-card:hover .menu-card-media img.is-loaded {
+  transform: scale(1.05);
+}
+
+/* Staggered Hero Entrance */
+.hero-badges {
+  animation: heroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-title {
+  animation: heroFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+}
+
+.hero-subtitle {
+  animation: heroFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
+}
+
+.hero-ctas {
+  animation: heroFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+.hero-meta {
+  animation: heroFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both;
+}
+
+.hero-visual {
+  animation: heroFadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
+}
+
+.hero-floating-card {
+  animation: heroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+}
+
+/* Scroll Reveal Transitions */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.menu-card.reveal:nth-child(2),
+.highlight-card.reveal:nth-child(2),
+.review-card.reveal:nth-child(2),
+.vm-card.reveal:nth-child(2) {
+  transition-delay: 0.08s;
+}
+
+.menu-card.reveal:nth-child(3),
+.highlight-card.reveal:nth-child(3),
+.review-card.reveal:nth-child(3) {
+  transition-delay: 0.16s;
+}
+
+.menu-card.reveal:nth-child(4),
+.highlight-card.reveal:nth-child(4) {
+  transition-delay: 0.24s;
+}
+
+.menu-card.reveal:nth-child(5) {
+  transition-delay: 0.32s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-badges,
+  .hero-title,
+  .hero-subtitle,
+  .hero-ctas,
+  .hero-meta,
+  .hero-visual,
+  .hero-floating-card,
+  .hero-image-frame,
+  .menu-card-media {
+    animation: none !important;
+  }
+
+  .reveal,
+  .hero-image-frame img,
+  .menu-card-media img {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

@@ -2,8 +2,12 @@
  * Amul Parlour — Interactive Storefront Script
  */
 
+let revealObserver = null;
+
 document.addEventListener("DOMContentLoaded", () => {
+  initScrollReveal();
   renderMenuCards("all");
+  initImageShimmer();
   setupCategoryFilters();
   setupMobileNav();
   updateOpenStatusBadge();
@@ -40,7 +44,7 @@ function renderMenuCards(activeFilter) {
       )}`;
 
       return `
-        <article class="menu-card" data-category="${escapeHtml(category.filterGroup)}">
+        <article class="menu-card reveal" data-category="${escapeHtml(category.filterGroup)}">
           <div class="menu-card-media">
             <img src="${escapeHtml(category.image)}" alt="${escapeHtml(category.imageAlt)}" loading="lazy" />
             <span class="menu-card-badge">${escapeHtml(category.badge)}</span>
@@ -64,6 +68,67 @@ function renderMenuCards(activeFilter) {
       `;
     })
     .join("");
+
+  initImageShimmer(grid);
+  observeRevealElements(grid.querySelectorAll(".reveal"));
+}
+
+/**
+ * Shimmer skeleton until images finish loading
+ */
+function initImageShimmer(scope = document) {
+  const images = scope.querySelectorAll(".hero-image-frame img, .menu-card-media img");
+  images.forEach((img) => {
+    const wrapper = img.closest(".hero-image-frame, .menu-card-media");
+    const markLoaded = () => {
+      img.classList.add("is-loaded");
+      if (wrapper) wrapper.classList.add("loaded");
+    };
+
+    if (img.complete && img.naturalWidth > 0) {
+      requestAnimationFrame(markLoaded);
+    } else {
+      img.addEventListener("load", markLoaded, { once: true });
+      img.addEventListener("error", markLoaded, { once: true });
+    }
+  });
+}
+
+/**
+ * Smooth scroll-triggered reveal for text, cards, and sections
+ */
+function initScrollReveal() {
+  const targets = document.querySelectorAll(
+    ".section-header, .highlight-card, .vm-card, .rating-summary-banner, .review-card, .footer-info-card, .map-wrapper"
+  );
+  targets.forEach((el) => el.classList.add("reveal"));
+
+  if (!("IntersectionObserver" in window)) {
+    document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+
+  revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+  );
+
+  observeRevealElements(document.querySelectorAll(".reveal"));
+}
+
+function observeRevealElements(elements) {
+  if (!revealObserver) {
+    elements.forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+  elements.forEach((el) => revealObserver.observe(el));
 }
 
 /**
