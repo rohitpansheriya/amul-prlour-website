@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amul Parlour — Ice Cream Shop &amp; Dairy Parlour | Hirabaugh, Surat</title>
+  <meta
+    name="description"
+    content="Official Amul Parlour at G-10, Sargam Doctor House, Varachha Main Rd, Hirabaugh, Surat. Fresh Amul Ice Cream Scoops, Sundaes, Family Packs, Kool Milkshakes, Shrikhand, Lassi &amp; Daily Dairy. Open daily 9:30 AM – 11:30 PM."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Local Business Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "IceCreamShop",
+      "name": "Amul Parlour",
+      "description": "Ice Cream Shop & Dairy Parlour in Hirabaugh, Varachha Main Rd, Surat offering Dine-in and Kerbside Pickup.",
+      "telephone": "+918866390389",
+      "url": "https://amul.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "G-10, Sargam Doctor House, Varachha Main Rd, Beside Doctor House, Tapsil Society, Hirabaugh",
+        "addressLocality": "Surat",
+        "addressRegion": "Gujarat",
+        "postalCode": "395006",
+        "addressCountry": "IN"
+      },
+      "openingHours": "Mo-Su 09:30-23:30",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.5",
+        "reviewCount": "70"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- Top Info Strip -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>🍨 Official Amul Parlour • Hirabaugh, Varachha Main Rd, Surat</span>
+      <span>•</span>
+      <span>Open Daily (Mon–Sun): 9:30 AM – 11:30 PM</span>
+      <span>•</span>
+      <a href="tel:+918866390389">Call / WhatsApp: +91 88663 90389</a>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Amul Parlour Home">
+        <div class="brand-mark" aria-hidden="true">A</div>
+        <div class="brand-text">
+          <strong>Amul Parlour</strong>
+          <span>Ice Cream Shop &amp; Dairy Parlour</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#menu">Menu &amp; Dairy</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#vision-mission">Vision &amp; Mission</a></li>
+          <li><a href="#reviews">Reviews (4.5 ★)</a></li>
+          <li><a href="#location">Location &amp; Hours</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+918866390389" class="btn btn-primary nav-call-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call Now
+        </a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="hours-badge">
+              <span class="status-dot" id="live-status-dot"></span>
+              <span id="live-status-text">Open Daily • 9:30 AM – 11:30 PM</span>
+            </span>
+            <span class="rating-pill">★ 4.5 Google Rating (70+ Reviews)</span>
+          </div>
+
+          <h1 class="hero-title">
+            The Taste of India, Served <span>Fresh &amp; Chilled</span> in Hirabaugh.
+          </h1>
+
+          <p class="hero-subtitle">
+            Welcome to your neighbourhood <strong>Amul Parlour</strong> on Varachha Main Rd, Surat.
+            Drop in for rich ice cream scoops, loaded sundaes, thick shakes, traditional Shrikhand,
+            and fresh daily Amul dairy — from morning milk to 11:30 PM dessert cravings.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="tel:+918866390389" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Call Now
+            </a>
+            <a
+              href="https://maps.app.goo.gl/xGt2UAZf8q7rr6VE6"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              Get Directions
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 7v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7"/><path d="M21 7H3l2-4h14l2 4z"/>
+              </svg>
+              Dine-in &amp; Kerbside Pickup
+            </div>
+            <div class="hero-meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Open Mon–Sun till 11:30 PM
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="images/hero-parlour.jpg"
+              alt="Amul Parlour fresh ice cream cones, sundaes, and chilled milkshakes"
+            />
+          </div>
+          <div class="hero-floating-card">
+            <div class="hero-floating-icon" aria-hidden="true">★</div>
+            <div>
+              <strong>4.5 ★ Rated Parlour</strong>
+              <span>70+ Happy Surat Customers • Sargam Doctor House</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Menu / Products Showcase -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Popular Menu &amp; Dairy</span>
+          <h2 class="section-title">Creamy Scoops, Chilled Shakes &amp; Daily Dairy</h2>
+          <p class="section-subtitle">
+            From late-night waffle cones and family party tubs to fresh morning Butter, Paneer, and Milk —
+            everything authentic from <a href="https://amul.com" target="_blank" rel="noopener noreferrer" style="color: var(--amul-blue); font-weight: 700;">amul.com</a>.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter menu categories">
+          <button class="filter-btn active" data-filter="all">All Products</button>
+          <button class="filter-btn" data-filter="ice-cream">Scoops &amp; Sundaes</button>
+          <button class="filter-btn" data-filter="family-packs">Family Packs</button>
+          <button class="filter-btn" data-filter="beverages">Kool &amp; Shakes</button>
+          <button class="filter-btn" data-filter="traditional-dairy">Shrikhand, Lassi &amp; Dairy</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <!-- Cards populated dynamically from menu-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Highlights Section -->
+    <section class="highlights-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Why Visit Us</span>
+          <h2 class="section-title">Built for Quick Stops &amp; Family Treat Nights</h2>
+          <p class="section-subtitle">
+            Conveniently located beside Doctor House on Varachha Main Rd with fast, friendly service every day.
+          </p>
+        </div>
+
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/>
+              </svg>
+            </div>
+            <h3>Welcoming Dine-in</h3>
+            <p>Sit back with family and friends to enjoy freshly scooped sundaes, cones, and chilled shakes.</p>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </div>
+            <h3>Kerbside Pickup</h3>
+            <p>In a hurry on Varachha Main Rd? Call or WhatsApp ahead for quick kerbside handoff.</p>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+            </div>
+            <h3>Late-Night Hours</h3>
+            <p>Open daily Monday through Sunday from 9:30 AM right up to 11:30 PM for post-dinner treats.</p>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <h3>4.5 ★ Customer Rating</h3>
+            <p>Loved by 70+ local reviewers for fresh stock, clean parlour hygiene, and warm hospitality.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section class="vm-section" id="vision-mission">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Our Purpose &amp; Promise</span>
+          <h2 class="section-title">Vision &amp; Mission</h2>
+          <p class="section-subtitle">
+            Rooted in Amul’s cooperative spirit of purity and trust, we bring farm-fresh dairy and
+            joyful ice cream moments to families across Hirabaugh &amp; Varachha, Surat.
+          </p>
+        </div>
+
+        <div class="vm-grid">
+          <article class="vm-card featured">
+            <div class="vm-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3>Our Vision</h3>
+            <p>
+              To be Hirabaugh and Varachha’s most loved neighbourhood dairy and ice cream parlour —
+              where every family knows they can count on 100% authentic Amul purity, warm hospitality,
+              and memorable dessert moments from morning till late night.
+            </p>
+            <ul class="vm-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Champion Amul’s “Taste of India” standard in every scoop and dairy pack.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Create a clean, welcoming space for families, students, and late-night visitors.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="vm-card">
+            <div class="vm-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>
+              </svg>
+            </div>
+            <h3>Our Mission</h3>
+            <p>
+              To serve fresh, hygienically stored Amul ice creams, milkshakes, traditional Shrikhand &amp; Lassi,
+              and everyday dairy essentials at honest prices with fast Dine-in and Kerbside Pickup.
+            </p>
+            <ul class="vm-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Maintain strict cold-chain storage so every tub, paneer pack, and cone stays fresh.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Stay open daily 9:30 AM – 11:30 PM to serve both morning dairy needs and late-night cravings.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Customer Love</span>
+          <h2 class="section-title">What Surat Families Say About Us</h2>
+          <p class="section-subtitle">
+            Proudly serving Hirabaugh and Varachha with authentic Amul quality and friendly service.
+          </p>
+        </div>
+
+        <div class="rating-summary-banner">
+          <div class="rating-score-box">
+            <div class="rating-big-number">4.5</div>
+            <div>
+              <div class="rating-stars" aria-label="4.5 out of 5 stars">★★★★½</div>
+              <p><strong>70+ Google Reviews</strong> • Amul Parlour, Hirabaugh</p>
+            </div>
+          </div>
+          <a
+            href="https://maps.app.goo.gl/xGt2UAZf8q7rr6VE6"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            View on Google Maps
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 stars">★★★★★</div>
+              <p class="review-quote">
+                “Our go-to spot in Hirabaugh for post-dinner ice cream! They are open till 11:30 PM,
+                the Rajbhog and Chocolate Fudge sundaes are always fresh, and the staff is super polite.”
+              </p>
+            </div>
+            <div class="reviewer">
+              <div class="reviewer-avatar" aria-hidden="true">HP</div>
+              <div>
+                <strong>Harshil Patel</strong>
+                <span>Local Guide • Dine-in</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 stars">★★★★★</div>
+              <p class="review-quote">
+                “Very convenient kerbside pickup right on Varachha Main Road. I message on WhatsApp
+                for family packs, paneer, and Amul butter, and my order is packed and ready in minutes.”
+              </p>
+            </div>
+            <div class="reviewer">
+              <div class="reviewer-avatar" aria-hidden="true">KD</div>
+              <div>
+                <strong>Krunal Desai</strong>
+                <span>Verified Customer • Kerbside Pickup</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 stars">★★★★★</div>
+              <p class="review-quote">
+                “Clean, well-stocked official Amul Parlour. From chilled Amul Kool and Lassi in the
+                afternoon to Mango Shrikhand for family gatherings, everything is fresh and reasonably priced.”
+              </p>
+            </div>
+            <div class="reviewer">
+              <div class="reviewer-avatar" aria-hidden="true">MS</div>
+              <div>
+                <strong>Meera Shah</strong>
+                <span>Verified Customer • Hirabaugh</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Location & Contact Footer -->
+  <footer class="contact-footer" id="location">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-info-card">
+          <div>
+            <span class="footer-brand-badge">Official Amul Parlour • Surat</span>
+            <h2>Visit Us in Hirabaugh</h2>
+            <p class="footer-lead">
+              Stop by for dine-in scoops or call/WhatsApp for quick kerbside pickup on Varachha Main Rd.
+            </p>
+          </div>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Address</strong>
+                <p>
+                  G-10, Sargam Doctor House, Varachha Main Rd, Beside Doctor House, Tapsil Society,
+                  Hirabaugh, Surat, Gujarat 395006
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Phone &amp; WhatsApp</strong>
+                <a href="tel:+918866390389">+91 88663 90389</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Opening Hours</strong>
+                <p>Open Daily (Monday – Sunday): 9:30 AM – 11:30 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-ctas">
+            <a href="tel:+918866390389" class="btn btn-primary">Call +91 88663 90389</a>
+            <a
+              href="https://wa.me/918866390389?text=Hi%20Amul%20Parlour%20Hirabaugh%2C%20I%20would%20like%20to%20place%20a%20quick%20order."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+            >
+              WhatsApp Quick Order
+            </a>
+          </div>
+        </div>
+
+        <!-- Embedded Google Map Frame; clicking anywhere on the map opens the exact Google Maps link -->
+        <div class="map-wrapper">
+          <iframe
+            title="Amul Parlour Hirabaugh Surat Location Map"
+            src="https://www.google.com/maps?q=G-10%2C+Sargam+Doctor+House%2C+Varachha+Main+Rd%2C+Hirabaugh%2C+Surat%2C+Gujarat+395006&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <a
+            href="https://maps.app.goo.gl/xGt2UAZf8q7rr6VE6"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="map-click-overlay"
+            aria-label="Open Amul Parlour location in Google Maps"
+          >
+            <span class="map-open-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              Click Map to Open in Google Maps
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Amul Parlour — Hirabaugh, Varachha Main Rd, Surat. Dine-in &amp; Kerbside Pickup.</p>
+        <p>
+          <a href="#vision-mission">Vision &amp; Mission</a> •
+          Official Brand Reference:
+          <a href="https://amul.com" target="_blank" rel="noopener noreferrer">amul.com</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Quick Actions -->
+  <div class="mobile-sticky-bar" aria-label="Quick Contact Actions">
+    <a href="tel:+918866390389" class="btn btn-primary">Call Now</a>
+    <a
+      href="https://wa.me/918866390389?text=Hi%20Amul%20Parlour%2C%20I%20would%20like%20to%20order."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-whatsapp"
+    >
+      WhatsApp Order
+    </a>
+  </div>
+
+  <script src="menu-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
