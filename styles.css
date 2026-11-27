@@ -419,10 +419,12 @@ h4 {
 }
 
 .hero-image-frame img {
+  position: relative;
+  z-index: 1;
   width: 100%;
   height: 100%;
   object-fit: contain;
-  background: #ffffff;
+  background: transparent;
 }
 
 .hero-floating-card {
@@ -533,11 +535,13 @@ h4 {
 }
 
 .menu-card-media img {
+  position: relative;
+  z-index: 1;
   width: 100%;
   height: 100%;
   object-fit: contain;
-  background: #ffffff;
-  padding: 8px;
+  background: transparent;
+  padding: 6px;
   transition: transform 0.45s ease;
 }
 
@@ -549,6 +553,7 @@ h4 {
   position: absolute;
   top: 14px;
   left: 14px;
+  z-index: 2;
   background: rgba(255, 255, 255, 0.95);
   color: var(--amul-blue);
   font-size: 0.78rem;
@@ -1213,6 +1218,19 @@ h4 {
 .menu-card-media.loaded {
   animation: none;
   background: var(--amul-blue-soft);
+}
+
+.hero-image-frame.loaded::before,
+.menu-card-media.loaded::before {
+  content: "";
+  position: absolute;
+  inset: -16px;
+  background-image: var(--bg-img);
+  background-size: cover;
+  background-position: center;
+  filter: blur(18px) brightness(0.92) saturate(1.15);
+  transform: scale(1.12);
+  z-index: 0;
 }
 
 .hero-image-frame img,

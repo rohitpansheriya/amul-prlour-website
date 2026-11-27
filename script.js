@@ -82,7 +82,13 @@ function initImageShimmer(scope = document) {
     const wrapper = img.closest(".hero-image-frame, .menu-card-media");
     const markLoaded = () => {
       img.classList.add("is-loaded");
-      if (wrapper) wrapper.classList.add("loaded");
+      if (wrapper) {
+        const src = img.currentSrc || img.getAttribute("src");
+        if (src) {
+          wrapper.style.setProperty("--bg-img", `url("${src}")`);
+        }
+        wrapper.classList.add("loaded");
+      }
     };
 
     if (img.complete && img.naturalWidth > 0) {
