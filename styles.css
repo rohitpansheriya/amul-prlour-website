@@ -68,7 +68,10 @@ a {
 }
 
 /* Typography Helpers */
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
   font-family: "Outfit", "Plus Jakarta Sans", sans-serif;
   line-height: 1.18;
   letter-spacing: -0.02em;
@@ -1100,6 +1103,7 @@ h1, h2, h3, h4 {
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 992px) {
+
   .hero-grid,
   .vm-grid {
     grid-template-columns: 1fr;
@@ -1175,6 +1179,7 @@ h1, h2, h3, h4 {
   0% {
     background-position: 200% 0;
   }
+
   100% {
     background-position: -200% 0;
   }
@@ -1185,6 +1190,7 @@ h1, h2, h3, h4 {
     opacity: 0;
     transform: translateY(22px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -1194,13 +1200,11 @@ h1, h2, h3, h4 {
 /* Shimmer skeleton on image containers while loading */
 .hero-image-frame,
 .menu-card-media {
-  background: linear-gradient(
-    110deg,
-    #e8f2ff 20%,
-    #f5f9ff 35%,
-    #dbeafe 50%,
-    #e8f2ff 65%
-  );
+  background: linear-gradient(110deg,
+      #e8f2ff 20%,
+      #f5f9ff 35%,
+      #dbeafe 50%,
+      #e8f2ff 65%);
   background-size: 220% 100%;
   animation: shimmerSweep 1.5s linear infinite;
 }
@@ -1295,6 +1299,7 @@ h1, h2, h3, h4 {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .hero-badges,
   .hero-title,
   .hero-subtitle,

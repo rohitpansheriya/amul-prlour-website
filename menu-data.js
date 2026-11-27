@@ -16,7 +16,7 @@ const MENU_CATEGORIES = [
     title: "Amul Ice Cream Scoops & Sundaes",
     description:
       "Rich, creamy scoops in waffle cones, cups, and loaded sundaes with chocolate fudge and roasted nuts.",
-    image: "images/scoops-sundaes.png",
+    image: "images/scoops-sundaes.jpg",
     imageAlt: "Amul Ice Cream Scoops and Sundaes in waffle cones and bowls",
     whatsappText: "Hi Amul Parlour, I would like to order Amul Ice Cream Scoops & Sundaes.",
     items: [
@@ -33,7 +33,7 @@ const MENU_CATEGORIES = [
     title: "Family Packs & Tubs",
     description:
       "Take home 750ml, 1L, and 2L party tubs in classic Vanilla, Chocolate, Butterscotch, and Kesar Pista.",
-    image: "images/family-packs.png",
+    image: "images/family-pack.jpg",
     imageAlt: "Amul Ice Cream Family Packs and Tubs",
     whatsappText: "Hi Amul Parlour, I would like to order Amul Family Packs & Tubs.",
     items: [
@@ -67,7 +67,7 @@ const MENU_CATEGORIES = [
     title: "Shrikhand & Lassi",
     description:
       "Velvety Kesar Mango and Elaichi Shrikhand alongside chilled, frothy Amul Lassi & Masti Chaas.",
-    image: "images/shrikhand-lassi.jpg",
+    image: "images/Shrikhand-lassi.png",
     imageAlt: "Traditional Kesar Mango Shrikhand and chilled Lassi",
     whatsappText: "Hi Amul Parlour, I would like to order Shrikhand & Lassi.",
     items: [
@@ -84,7 +84,7 @@ const MENU_CATEGORIES = [
     title: "Fresh Dairy (Butter, Cheese, Paneer, Milk)",
     description:
       "Farm-fresh daily Amul essentials stocked fresh every morning — from golden Butter to soft Malai Paneer.",
-    image: "images/fresh-dairy.jpg",
+    image: "images/fresh-dairy.jpeg",
     imageAlt: "Fresh Amul Butter, Cheese, Paneer, and Milk",
     whatsappText: "Hi Amul Parlour, I would like to order Fresh Amul Dairy items.",
     items: [
