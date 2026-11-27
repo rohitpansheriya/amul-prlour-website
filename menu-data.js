@@ -22,8 +22,8 @@ const MENU_CATEGORIES = [
     items: [
       { name: "Single Scoop (Choice of Flavour)", price: "₹40" },
       { name: "Double Scoop Waffle Cone", price: "₹75" },
-      { name: "Rajbhog / Kesar Pista Scoop", price: "₹55" },
-      { name: "Hot Chocolate Fudge Sundae", price: "₹120" }
+      { name: "Rajbhog / Kesar Pista Scoop", price: "₹90" },
+      { name: "Vanilla Chocolate Fudge Sundae", price: "₹150" }
     ]
   },
   {
@@ -37,10 +37,10 @@ const MENU_CATEGORIES = [
     imageAlt: "Amul Ice Cream Family Packs and Tubs",
     whatsappText: "Hi Amul Parlour, I would like to order Amul Family Packs & Tubs.",
     items: [
-      { name: "Classic Vanilla Tub (750ml)", price: "₹145" },
-      { name: "Butterscotch Bliss Tub (750ml)", price: "₹170" },
-      { name: "Belgian Chocolate Tub (1L)", price: "₹240" },
-      { name: "Rajbhog Gold Family Pack (1L)", price: "₹260" }
+      { name: "Classic Vanilla FP (750ml)", price: "₹115" },
+      { name: "Butterscotch Bliss FP (750ml)", price: "₹135" },
+      { name: "Chocolate Chips FP (750ml)", price: "₹145" },
+      { name: "Rajbhog FP (750ml)", price: "₹190" }
     ]
   },
   {
@@ -55,9 +55,9 @@ const MENU_CATEGORIES = [
     whatsappText: "Hi Amul Parlour, I would like to order Amul Kool & Milkshakes.",
     items: [
       { name: "Amul Kool Kesar / Badam (180ml)", price: "₹25" },
-      { name: "Amul Kool Cafe / Chocolate", price: "₹30" },
-      { name: "Thick Belgian Chocolate Shake", price: "₹90" },
-      { name: "Mango Alphonso Cream Shake", price: "₹95" }
+      { name: "Amul Kool Cafe / Dark Chocolate (180ml)", price: "₹40" },
+      { name: "Amul Kool Coco (200ml)", price: "₹35" },
+      { name: "Kadhai Doodh (200ml)", price: "₹35" }
     ]
   },
   {
@@ -72,8 +72,8 @@ const MENU_CATEGORIES = [
     whatsappText: "Hi Amul Parlour, I would like to order Shrikhand & Lassi.",
     items: [
       { name: "Amul Mango / Kesar Shrikhand (200g)", price: "₹60" },
-      { name: "Amul Elaichi Shrikhand (500g)", price: "₹135" },
-      { name: "Chilled Sweet Lassi (200ml)", price: "₹25" },
+      { name: "Amul Elaichi Shrikhand (500g)", price: "₹125" },
+      { name: "Chilled Sweet Lassi (250ml)", price: "₹50" },
       { name: "Amul Masti Spiced Chaas", price: "₹15" }
     ]
   },
@@ -88,9 +88,9 @@ const MENU_CATEGORIES = [
     imageAlt: "Fresh Amul Butter, Cheese, Paneer, and Milk",
     whatsappText: "Hi Amul Parlour, I would like to order Fresh Amul Dairy items.",
     items: [
-      { name: "Amul Pasteurised Butter (100g / 500g)", price: "₹58 / ₹285" },
-      { name: "Amul Malai Fresh Paneer (200g)", price: "₹95" },
-      { name: "Amul Processed Cheese Cubes / Slices", price: "₹130" },
+      { name: "Amul Pasteurised Butter (100g / 500g)", price: "₹67 / ₹320" },
+      { name: "Amul Malai Fresh Paneer (200g)", price: "₹93" },
+      { name: "Amul processed cheese Cubes", price: "₹50" },
       { name: "Amul Gold / Taaza Fresh Milk", price: "MRP" }
     ]
   }
