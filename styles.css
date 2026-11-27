@@ -410,6 +410,7 @@ h4 {
 
 .hero-image-frame {
   position: relative;
+  z-index: 1;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 6px solid #ffffff;
@@ -429,6 +430,7 @@ h4 {
 
 .hero-floating-card {
   position: absolute;
+  z-index: 10;
   bottom: -18px;
   left: -18px;
   background: #ffffff;
